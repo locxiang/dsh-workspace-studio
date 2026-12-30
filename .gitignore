@@ -1,0 +1,14 @@
+# Dependencies and local tooling
+node_modules/
+.DS_Store
+
+# Logs, coverage, and packed artifacts
+*.log
+coverage/
+*.tgz
+
+# Local editor and environment files
+.env
+.env.*
+.idea/
+.vscode/

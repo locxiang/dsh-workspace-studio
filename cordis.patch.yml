@@ -1,0 +1,4 @@
+- insert:
+    - id: workspace-studio
+      name: dsh-workspace-studio
+      config: {}

@@ -1,0 +1,73 @@
+{
+  "name": "dsh-workspace-studio",
+  "version": "1.0.0",
+  "description": "Give DSH workspaces a clearer display name, color and description without renaming folders. Sort by recent activity, tint native sidebar folders, control expansion, open project folders, and request optional AI name and description suggestions from a bounded read-only excerpt.",
+  "type": "module",
+  "license": "MIT",
+  "author": "locxiang",
+  "homepage": "https://github.com/locxiang/dsh-workspace-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/locxiang/dsh-workspace-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/locxiang/dsh-workspace-studio/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "workspace",
+    "sidebar"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "locale/*.json",
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "docs",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": ">=0.4.0-rc.1 <0.5.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "lint": "eslint .",
+    "check": "npm run build:check && npm run lint && node scripts/check.mjs && npm test",
+    "test": "node --test test/*.test.mjs",
+    "prepack": "npm run build:check"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "eslint": "9.39.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

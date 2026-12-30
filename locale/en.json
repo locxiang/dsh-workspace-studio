@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace Studio",
+    "description": "Give workspaces a clearer display name, color and description without renaming their folders. Sort native sidebar workspaces by recent user messages or new Sessions, tint sidebar folder icons, switch expansion modes, and open project folders from their paths. Workspace Studio also offers on-demand AI suggestions from a bounded project excerpt using the default model; suggestions only fill the editor after you review them. Display names use DSH's native Workspace title; when disabled, automatic sorting stops while the current order and saved data remain."
+  }
+}
